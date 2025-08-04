@@ -1,0 +1,28 @@
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.exe
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.deps.json
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.runtimeconfig.json
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.pdb
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.AssemblyInfoInputs.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.AssemblyInfo.cs
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.csproj.CoreCompileInputs.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\refint\TriangleTypeIdentifier.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.pdb
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.genruntimeconfig.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TriangleTypeIdentifier\TriangleTypeIdentifier\obj\Debug\net8.0\ref\TriangleTypeIdentifier.dll
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.exe
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.deps.json
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.runtimeconfig.json
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.dll
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\bin\Debug\net8.0\TriangleTypeIdentifier.pdb
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.dll
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\refint\TriangleTypeIdentifier.dll
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.pdb
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\TriangleTypeIdentifier.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Desktop\C#\TriangleTypeIdentifier\obj\Debug\net8.0\ref\TriangleTypeIdentifier.dll
