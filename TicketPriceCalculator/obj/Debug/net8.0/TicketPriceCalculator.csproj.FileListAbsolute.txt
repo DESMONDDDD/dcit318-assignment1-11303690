@@ -1,0 +1,28 @@
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.exe
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.deps.json
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.runtimeconfig.json
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.pdb
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.AssemblyInfoInputs.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.AssemblyInfo.cs
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.csproj.CoreCompileInputs.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\refint\TicketPriceCalculator.dll
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.pdb
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.genruntimeconfig.cache
+C:\Users\ICONIC\Desktop\L300 SECOND SEMESTER\Programming 2 DCIT318\ASSIGNMENT1\TicketPriceCalculator\TicketPriceCalculator\obj\Debug\net8.0\ref\TicketPriceCalculator.dll
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.exe
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.deps.json
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.runtimeconfig.json
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.dll
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\bin\Debug\net8.0\TicketPriceCalculator.pdb
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.dll
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\refint\TicketPriceCalculator.dll
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.pdb
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\TicketPriceCalculator.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Desktop\C#\TicketPriceCalculator\obj\Debug\net8.0\ref\TicketPriceCalculator.dll
